@@ -42,13 +42,12 @@ These guidelines are subject to change.
 Check out the links below to get in touch with me, or to see the stuff I make & do!
 
 - Signal: [shibedrill.42](https://signal.me/#eu/OhieLDn1UL68-9JMrCa3jafrkOSosKONtAl0hMQ6Gceb7yQdQyxB4qXAX1-i6ZvY)
-- Matrix: [@shibedrill:matrix.shibedrill.site](https://matrix.to/#/@shibedrill:matrix.shibedrill.site)
 - Bluesky: [@shibedrill.site](https://bsky.app/profile/shibedrill.site)
 - Mastodon: [@shibedrill1@fosstodon.org](https://fosstodon.org/@shibedrill1)
-- Email: [shibedrill1@gmail.com](mailto:shibedrill1@gmail.com)
+- Email: [shibedrill@tutamail.com](mailto:shibedrill@tutamail.com)
 - Discord: [@shibedrill](https://discord.com/users/455089445666947082)
 - My PGP keys have been revoked and are no longer valid for signing. My SSH key is available below.
-- Personal Git Server: [shibedrill](https://git.shibedrill.site/shibedrill)
+- Git host: [tangled.org/shibedrill.site](https://tangled.org/shibedrill.site)
 - YouTube: [@ShibeDrill](https://youtube.com/c/shibedrill)
 - Carrd: [riverdev.carrd.co](https://riverdev.carrd.co)
 
